@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.17.0
+
+- Depends on `is_airlock_api` `^0.28.0`. No code change in `lib`.
+
 ## 0.16.0
 
 - Depends on `is_airlock_api` `^0.27.0`, so on
