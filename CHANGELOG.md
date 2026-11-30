@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.16.0
+
+- Depends on `is_airlock_api` `^0.27.0`, so on
+  `is_conversation_vocabulary` `^0.3.0`. No code change in `lib`.
+
 ## 0.15.0
 
 - No longer depends on `is_effects`, which is split into vocabularies.
