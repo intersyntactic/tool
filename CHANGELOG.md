@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.18.0
+
+- Depends on `is_airlock_api` `^0.29.0`, so on `checked_json` `^0.5.0` and
+  `is_shapes` `^0.7.0`, and on `is_tool_definition_vocabulary` `^0.8.1`, the
+  first release on checked_json 0.5. No code change in `lib`.
+
 ## 0.17.0
 
 - Depends on `is_airlock_api` `^0.28.0`. No code change in `lib`.
