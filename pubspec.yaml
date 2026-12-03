@@ -12,7 +12,7 @@ environment:
 dependencies:
   is_airlock_api: ^0.29.0
   is_program_request_vocabulary: ^0.1.0
-  is_tool_definition_vocabulary: ^0.8.0
+  is_tool_definition_vocabulary: ^0.8.1
 
 dev_dependencies:
   analyzer: ^14.7.0
