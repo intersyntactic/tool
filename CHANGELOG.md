@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.19.0
+
+- Depends on `is_airlock_api` `^0.30.0`, which moves `LoopUser` and `Suit` to
+  is_pool_user_vocabulary. Nothing here names them, and no wire format
+  changed. No code change in `lib`.
+
 ## 0.18.0
 
 - Depends on `is_airlock_api` `^0.29.0`, so on `checked_json` `^0.5.0` and
