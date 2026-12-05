@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.20.0
+
+- Depends on `is_airlock_api` `^0.31.0`, the web_address 0.2 line, and moves
+  to the strict-JSON vocabularies it now pins: `is_program_request_vocabulary`
+  `^0.3.0` and `is_tool_definition_vocabulary` `^0.10.0` (dev:
+  `is_file_request_vocabulary` `^0.5.0`, `is_relative_path_vocabulary`
+  `^0.2.1`). Nothing here names the types 0.31.0 changed. No code change in
+  `lib`.
+
 ## 0.19.0
 
 - Depends on `is_airlock_api` `^0.30.0`, which moves `LoopUser` and `Suit` to
