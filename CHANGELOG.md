@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.21.0
+
+- Depends on `is_airlock_api` `^0.32.0`, where an `Allow` holds what it was
+  decided for, one case per kind of program. Nothing here builds or reads
+  a decision, and the vocabulary versions are unchanged. No code change in
+  `lib`.
+
 ## 0.20.0
 
 - Depends on `is_airlock_api` `^0.31.0`, the web_address 0.2 line, and moves
