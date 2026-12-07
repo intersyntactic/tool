@@ -2,9 +2,11 @@
 
 ## 0.22.0
 
-- Depends on `is_airlock_api` `^0.33.0`, which moves only to
-  `is_conversation_vocabulary` `^0.6.0`. Nothing here names a conversation
-  type. No code change in `lib`.
+- Depends on `is_airlock_api` `^0.34.0`, where a driver pool is a driver
+  (`DriverPool` → `Driver`, `ModelPool` → `ModelDriver`, and so on). It
+  moves to `is_logbook_format` `^0.5.0`, `is_sign_in_vocabulary` `^0.1.4`
+  and `is_conversation_vocabulary` `^0.6.0`. Nothing here names a pool, a
+  driver or a conversation type. No code change in `lib`.
 
 ## 0.21.0
 
