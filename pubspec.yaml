@@ -3,14 +3,14 @@ description: >-
   What an intersyntactic tool does when it is called: a tool definition
   from is_tool_definition_vocabulary handled by actions the airlock
   decides, and a call run through to what the model is told.
-version: 0.21.0
+version: 0.22.0
 repository: https://github.com/intersyntactic/tool
 
 environment:
   sdk: ^3.13.0
 
 dependencies:
-  is_airlock_api: ^0.32.0
+  is_airlock_api: ^0.33.0
   is_program_request_vocabulary: ^0.3.0
   is_tool_definition_vocabulary: ^0.10.0
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.22.0
+
+- Depends on `is_airlock_api` `^0.33.0`, which moves only to
+  `is_conversation_vocabulary` `^0.6.0`. Nothing here names a conversation
+  type. No code change in `lib`.
+
 ## 0.21.0
 
 - Depends on `is_airlock_api` `^0.32.0`, where an `Allow` holds what it was
