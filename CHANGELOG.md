@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.24.0
+
+- Depends on `is_airlock_api` `^0.38.0`, which moves to
+  `is_conversation_vocabulary` `^0.9.0`, where printing a `ReplyText` or
+  `GrantedReplyKey` shows its length rather than its text. Nothing here
+  names either. No code change in `lib`.
+
 ## 0.23.0
 
 - Depends on `is_airlock_api` `^0.37.0`, where refusals no longer quote
