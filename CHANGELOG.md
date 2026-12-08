@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.23.0
+
+- Depends on `is_airlock_api` `^0.37.0`, where refusals no longer quote
+  their input and `WaitingToStart` moved to `is_trajectory_runner_api`.
+  Nothing here names either, and the vocabulary versions are unchanged. No
+  code change in `lib`.
+
 ## 0.22.0
 
 - Depends on `is_airlock_api` `^0.36.0`, the checked_json 0.6 line, and
