@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.22.0
+
+- Depends on `is_airlock_api` `^0.36.0`, the checked_json 0.6 line, and
+  moves to the vocabularies it pins: `is_program_request_vocabulary`
+  `^0.4.0` and `is_tool_definition_vocabulary` `^0.11.0` (dev:
+  `is_file_request_vocabulary` `^0.6.0`). No code change in `lib`.
+
 ## 0.21.0
 
 - Depends on `is_airlock_api` `^0.32.0`, where an `Allow` holds what it was
