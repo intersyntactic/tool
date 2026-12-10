@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.25.0
+
+- Depends on `is_airlock_api` `^0.39.0`, where the airlock records a deny
+  on an entry it did not decide, and a reply writer that throws is denied
+  as `ReplyDoesNotFitEndpoint`. `proposalRejectedToJson` is gone and
+  `readFromHistory` moved to `AirlockDecisionEntry`; nothing here names
+  either. No code change in `lib`.
+
 ## 0.24.0
 
 - Depends on `is_airlock_api` `^0.38.0`, which moves to
